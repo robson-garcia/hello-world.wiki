@@ -1,5 +1,7 @@
 **Dieta de 21 Dias**
 
+![](https://i.ytimg.com/vi/6f3Uuhcfxv8/hqdefault.jpg)
+
 **A Dieta de 21 dias é um Método Inovador e Cientificamente Comprovado para VOCÊ perder de 5 a 10 quilos de Gordura Corporal em Apenas 21 dias - 100% Garantido. **
 
 Agora Finalmente VOCÊ pode perder peso, queimar Gordura, reduzir a sua cintura, acelerar o seu metabolismo, ter um cabelo, pele e unhas mais saudáveis, melhorar o seu tônus muscular, aumentar a sua energia, reduzir a celulite, melhorar os níveis de colesterol e desfrutar de muitos outros Benefícios seguindo o Método passo a passo da Dieta de 21 dias.
