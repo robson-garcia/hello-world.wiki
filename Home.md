@@ -10,8 +10,6 @@ Sem passar fome, sem tomar remédios prejudiciais, sem se matar de fazer exercí
 
 A Dieta de 21 dias foi desenvolvida pelo Dr. Rodolfo Aurélio (Naturopata com Formação Internacional) e tem Ajudado Centenas de Pessoas a atingir seus objetivos de Perda de Peso - mais rápido do que qualquer outra dieta que existe no mercado.
 
-![](https://goo.gl/images/WXp6oI)
-
 [Saiba Mais](https://go.hotmart.com/X5078374X)
 
 
